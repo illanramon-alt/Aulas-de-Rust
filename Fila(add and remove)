@@ -1,0 +1,23 @@
+fn main()
+{
+    let mut fila: Vec<i32> = Vec::new();
+    // Enfileirar (push adiciona no final)
+    println!("Fila inicial: {:?}", fila);
+
+    fila.push(10);
+    fila.push(20);
+    fila.push(30);
+
+
+
+
+
+
+if !fila.is_empty()
+{
+    let valor = fila.remove(1);
+    println!("Removido da fila: {:?}", valor);
+    println!("Fila após remoção: {:?}", fila);
+
+}
+}
